@@ -3,7 +3,7 @@
 ## Team and project
 - **Team ID:** Team Strix
 - **Project title:** From Data to Decisions: Crime in Karachi
-- **Team members:** [Ayesha Awan,Sharleez Afzaal,Salman jalal,Sufyan] (Coordinator); [Name] (Data Lead); [Name] (Analysis Lead); [Name] (Documentation & Presentation)
+- **Team members:** [Ayesha Awan,Sharleez Afzaal,Salman jalal,Sufyan] (Coordinator):Sharleez Afzaal (Data inspection and quality log): salman jalal (Analysis Lead):salman jalal (Documentation & Presentation): ayesha awan
 - **Course:** Introduction to Computer Applications (ICA)
 - **Data source:** Karachi crime records (CSV file provided to our group), 16,500 rows and 20 columns before cleaning
 
